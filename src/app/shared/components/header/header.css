@@ -1,0 +1,27 @@
+.container-fluid{
+    border-bottom: 1px solid var(--color-primary);
+}
+
+header a{
+    text-decoration: none;
+}
+
+h1{
+    font-weight: bold;
+    color: var(--color-text);
+}
+
+h1 span{
+    color: var(--color-secondary);
+}
+
+ul li a{
+    color: var(--color-text);
+    transition: .5s;
+}
+
+ul li a:hover{
+    padding: .4em;
+    border-radius: .4em;
+    background-color: var(--color-secondary);
+}
